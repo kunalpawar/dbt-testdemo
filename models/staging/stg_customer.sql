@@ -8,4 +8,4 @@ SELECT
     last_name,
     email,
     created_at
-FROM {{ source('databricks_catalog', 'customer') }}
+FROM {{ source('silver', 'customer') }}
