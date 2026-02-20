@@ -8,4 +8,4 @@ SELECT
     order_date,
     total_amount,
     status
-FROM {{ source('databricks_catalog', 'orders') }}
+FROM {{ source('silver', 'orders') }}

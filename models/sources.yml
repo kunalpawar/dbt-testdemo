@@ -1,7 +1,7 @@
 version: 2
 
 sources:
-  - name: databricks_catalog
+  - name: silver
     tables:
       - name: customer
       - name: orders
